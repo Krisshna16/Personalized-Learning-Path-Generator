@@ -1,0 +1,50 @@
+# Core Dependencies
+# ==================
+
+# DSPy - LLM programming framework for structured prompting
+dspy-ai>=2.4.0,<3.0.0
+
+# OpenAI - Required by DSPy for API compatibility
+openai>=1.0.0,<2.0.0
+
+# Anthropic - Claude API support (optional, for future use)
+anthropic>=0.18.0,<1.0.0
+
+# Python-dotenv - Environment variable management
+python-dotenv>=1.0.0,<2.0.0
+
+# Requests - HTTP library for API calls
+requests>=2.31.0,<3.0.0
+
+# Pydantic - Data validation and settings management
+pydantic>=2.0.0,<3.0.0
+
+
+# CLI Dependencies
+# ================
+
+# Rich - Beautiful terminal formatting and progress bars
+rich>=13.0.0,<14.0.0
+
+# Typer - Modern CLI framework
+typer>=0.9.0,<1.0.0
+
+
+# Web Interface Dependencies
+# ===========================
+
+# Gradio - Primary web UI framework (recommended)
+gradio>=4.0.0,<5.0.0
+
+# Streamlit - Alternative web UI framework
+streamlit>=1.28.0,<2.0.0
+
+
+# Optional Dependencies
+# ======================
+
+# Pytest - For running tests (development only)
+# pytest>=7.4.0,<8.0.0
+
+# Black - Code formatting (development only)
+# black>=23.0.0,<24.0.0
